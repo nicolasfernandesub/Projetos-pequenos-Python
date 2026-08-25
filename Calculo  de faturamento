@@ -1,0 +1,7 @@
+PRECO_CASQUINHA = 5 # #CONSTANTE
+PRECO_SHAKE = 15   #CONSTANTE
+casquinhas = 20  #variavel
+shakes = 10  #variavel
+
+total = casquinhas * PRECO_CASQUINHA + shakes * PRECO_SHAKE
+print("Faturamento:", total)
